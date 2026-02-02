@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>I LOVE YOU 💗</title>
+
+<style>
+body {
+  margin: 0;
+  background: radial-gradient(circle, #ffd6eb, #ff9ad5, #ff69b4);
+  font-family: "Comic Sans MS", "Arial Rounded MT Bold", cursive;
+  color: hotpink;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+header {
+  background: linear-gradient(to right, #ff69b4, #ffc0cb);
+  padding: 30px;
+  border-bottom: 6px dotted white;
+  box-shadow: 0 5px 20px pink;
+}
+
+header h1 {
+  font-size: 90px;
+  margin: 0;
+  color: white;
+  text-shadow: 5px 5px hotpink;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%,100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+marquee {
+  font-size: 28px;
+  background: white;
+  color: deeppink;
+  padding: 10px;
+  border-top: 4px dotted hotpink;
+  border-bottom: 4px dotted hotpink;
+}
+
+.love-box {
+  background: #fff0f8;
+  border: 6px dotted hotpink;
+  width: 75%;
+  margin: 40px auto;
+  padding: 30px;
+  box-shadow: 0 0 40px hotpink;
+  font-size: 26px;
+}
+
+button {
+  background: hotpink;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  font-size: 22px;
+  margin: 20px;
+  cursor: pointer;
+  box-shadow: 4px 4px white;
+}
+
+.pinterest {
+  column-count: 4;
+  column-gap: 20px;
+  padding: 30px;
+}
+
+.pinterest img {
+  width: 100%;
+  border-radius: 25px;
+  margin-bottom: 20px;
+  border: 4px solid pink;
+  box-shadow: 0 0 20px hotpink;
+}
+
+.anime-gifs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin: 40px;
+}
+
+.anime-gifs img {
+  width: 220px;
+  border-radius: 20px;
+  border: 5px dotted hotpink;
+  box-shadow: 0 0 20px pink;
+}
+
+.heart {
+  position: fixed;
+  font-size: 30px;
+  animation: floatUp 6s linear;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(100vh) scale(1); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(-10vh) scale(1.6); opacity: 0; }
+}
+
+footer {
+  background: white;
+  border-top: 6px dotted hotpink;
+  padding: 25px;
+  font-size: 22px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>I LOVE YOU</h1>
+</header>
+
+<marquee behavior="alternate">💗 FOREVER ♡ EVER ♡ ALWAYS 💗</marquee>
+
+<audio id="loveSong" autoplay loop>
+  <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_c9b6a6a7b3.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="playMusic()">💿 CLICK 4 MUSIC 💗</button>
+
+<div class="love-box">
+  💕 you are my favorite person  
+  <br><br>
+  ♡ pink hearts forever ♡  
+  <br><br>
+  ★ made with love ★
+</div>
+
+<div class="anime-gifs">
+  <img src="https://media.tenor.com/2roX3uxz_68AAAAC/anime-love.gif">
+  <img src="https://media.tenor.com/8zK9nqj2v8YAAAAC/anime-hug.gif">
+  <img src="https://media.tenor.com/L9ZKkZQpQxAAAAAC/anime-kiss.gif">
+</div>
+
+<div class="pinterest">
+  <img src="https://i.pinimg.com/564x/8b/36/5a/8b365a6f7d6f6d47a0c91d4c6e88f4e1.jpg">
+  <img src="https://i.pinimg.com/564x/12/0a/6f/120a6f8b9c9b3c34f9db7e6a9c5f9d8e.jpg">
+  <img src="https://i.pinimg.com/564x/f6/9e/3a/f69e3a8c9b6e1d7e6a3d4c1e2f8a9b0c.jpg">
+</div>
+
+<footer>
+  💖 I LOVE YOU 💖<br>Y2K PINK INTERNET DREAM
+</footer>
+
+<script>
+function playMusic() {
+  document.getElementById("loveSong").play();
+}
+
+function spawnHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "💗";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 6000);
+}
+setInterval(spawnHeart, 350);
+</script>
+
+</body>
+</html>
